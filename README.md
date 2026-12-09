@@ -1,9 +1,8 @@
-- 👋 Hi, I’m @ana-furlanes
-- 👀 I’m interested in sharing my knowledge in the area of technical documentation
-- 🌱 I’m currently learning more about technical documentation and its universe and also the construction area I work today
-- 📫 How to reach me: send me an email
+### Hi, I'm Ana Furlanes 👋
 
-<!---
-ana-furlanes/ana-furlanes is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Technical Writer and AI Knowledge Curator focused on clear, structured documentation, API references, and *Docs-as-Code* workflows.
+
+- 📚 **What I do:** User guides, release notes, REST & SOAP API docs (OpenAPI/Swagger, Postman), and AI-assisted content workflows.
+- 🛠️ **Stack & tools:** Markdown/MDX, Astro, Git, GitHub/GitLab CI/CD, Azure DevOps, Confluence, Jira, and AI tools.
+- 🌐 **Languages:** Portuguese (Native), English (Advanced), Spanish (Conversational).
+- 📫 **Connect with me:** [LinkedIn](https://br.linkedin.com/in/anafurlanes) · [Portfolio](https://sites.google.com/view/anafurlanes)
