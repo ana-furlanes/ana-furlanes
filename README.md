@@ -5,4 +5,4 @@ Technical Writer and AI Knowledge Curator focused on clear, structured documenta
 - 📚 **What I do:** User guides, release notes, REST & SOAP API docs (OpenAPI/Swagger, Postman), and AI-assisted content workflows.
 - 🛠️ **Stack & tools:** Markdown/MDX, Astro, Git, GitHub/GitLab CI/CD, Azure DevOps, Confluence, Jira, and AI tools.
 - 🌐 **Languages:** Portuguese (Native), English (Advanced), Spanish (Conversational).
-- 📫 **Connect with me:** [LinkedIn](https://br.linkedin.com/in/anafurlanes) · [Portfolio](https://sites.google.com/view/anafurlanes)
+- 📫 **Connect with me:** [LinkedIn](https://br.linkedin.com/in/anafurlanes) · [Portfolio](https://ana-furlanes.github.io/)
